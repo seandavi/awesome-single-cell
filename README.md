@@ -616,6 +616,7 @@ Software packages sorted by Gitub Stars.
 - [Toolome](https://toolome.bio) - [Web] - Hand-verified directory of AI tools for biology, including single-cell foundation models, spatial omics and perturbation models, with license, paper and release-date metadata.
 - [V-SVA](https://github.com/nlawlor/V-SVA) - An R Shiny application for detecting and annotating hidden sources of variation in single cell RNA-seq data.
 - [WOT](https://broadinstitute.github.io/wot/) - Waddington Optimal Transport (wot) uses time-course data to infer how the probability distribution of cells in gene-expression space evolves over time, by using the mathematical approach of optimal transport.
+- [SpecStream Data Catalog](https://specstream.ai/data) : 24.57M+ structured CSV datasets across 140+ families and 36 native languages covering global companies, legal subprocessors, SEC filings, and foundation grantmakers.
 
 ### Interactive visualization and analysis
 

@@ -287,6 +287,7 @@ Software packages sorted by Gitub Stars.
 
 - [dropsim](https://github.com/marchinilab/dropsim) - [R] - Simulating droplet based scRNA-seq data.
 - [powsimR](https://bvieth.github.io/powsimR/) - [R] - Power analysis is essential to optimize the design of RNA-seq experiments and to assess and compare the power to detect differentially expressed genes. [PowsimR](https://academic.oup.com/bioinformatics/article/33/21/3486/3952669) is a flexible tool to simulate and evaluate differential expression from bulk and especially single-cell RNA-seq data making it suitable for a priori and posterior power analyses.
+- [SAVE](https://github.com/fdu-wangfeilab/sc-save) - [Python] - Multi-condition single-cell RNA-seq generative framework combining LLM-guided Optimal Transport gene blocks with a Gene-Block Attention VAE and latent DiT Flow Matching for conditional cell synthesis, zero-shot batch correction, and perturbation prediction (`pip install sc-save`). [SAVE (ICLR 2026)](https://openreview.net/forum?id=l7QEoK4uDP).
 - [splatter](http://bioconductor.org/packages/splatter/) - [R] - Splatter is a package for the simulation of single-cell RNA sequencing count data. It provides a simple interface for creating complex simulations that are reproducible and well-documented.
 - [symsim](https://github.com/YosefLab/SymSim) - [R] - SymSim (Synthetic model of multiple variability factors for Simulation) is an R package for simulation of single cell RNA-Seq data.
 
